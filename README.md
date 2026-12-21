@@ -12,7 +12,7 @@ I'm a firm Neovim user, and I share my configuration in my [kickstart.nvim](http
 
 ### Academic
 
-- **[M.Sc. thesis](https://github.com/pablo-deike/gm-reduction)**: A math-heavy statistical optimization project investigating how to retain similar information from highly dense, memory-heavy Gaussian mixture distributions (a fancy name for a sum of Gaussian distributions).
+- **[M.Sc. thesis](https://github.com/pablo-deike/gm_reduction)**: A math-heavy statistical optimization project investigating how to retain similar information from highly dense, memory-heavy Gaussian mixture distributions (a fancy name for a sum of Gaussian distributions).
 - **[B.Sc. thesis](https://github.com/pablo-deike/NN_binding_energy)**: Neural networks that predict the binding energy of atomic nuclei. Done before the era of agentic coding.
 
 ### Personal
@@ -21,5 +21,5 @@ I'm a firm Neovim user, and I share my configuration in my [kickstart.nvim](http
 
 ### Learning projects
 
-- **[C++ Redis replica](https://github.com/pablo-deike/my-redis)**: A Redis replica built to learn the basics of C++. Done before the agentic coding era.
+- **[C++ Redis replica](https://github.com/pablo-deike/my_redis)**: A Redis replica built to learn the basics of C++. Done before the agentic coding era.
 - **[Own-GPT](https://github.com/pablo-deike/my-own-gpt)**: Following Andrej Karpathy's tutorial to learn the basics of transformers, adapted so it can be trained and run on my own machine without a GPU.
