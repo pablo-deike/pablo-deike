@@ -17,7 +17,7 @@ I'm a firm Neovim user, and I share my configuration in my [kickstart.nvim](http
 
 ### Personal
 
-- get-stronger: A free workout-tracking app that anyone can download to their Android phone. Built for everyone who is annoyed by the high prices of simple workout trackers. For now it has no backup or authentication.
+- **[get-stronger](https://github.com/pablo-deike/get-stronger-app)**: A free workout-tracking app that anyone can download to their Android phone. Built for everyone who is annoyed by the high prices of simple workout trackers. For now it has no backup or authentication.
 
 ### Learning projects
 
